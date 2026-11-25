@@ -12,8 +12,9 @@ This Page contains ideas that just come to mind. Whether they are projects that 
 - **Salae Logic Analyzer** so I can finally measure my FDCAN signals.
 - **7-Port USB 2.0 Hub** that may work better than my current USB-HUB
 - **Small Desktop Smart Home Display** using an STM32H7 Controller with a Touch Display
-	- Use [grvl](https://github.com/antmicro/grvl) as graphics library
+	- Use [grvl](https://github.com/antmicro/grvl) or  [lvgl](https://lvgl.io/)
 	- Might use this Display [Waveshare - 4-inch IPS 720x720px](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-2/lf40-720720-ark.htm)
+	- Use SPE with PoDL?
 - **LED Cube** similar to the one from [Greg Davill - Mini LED Cube](https://gregdavill.com/posts/mini-led-cube/) but the Cube is powered and controlled over Single Pair Ethernet (SPE).
 - **Single Pair Ethernet Switch**: Switch providing a normal Ethernet connection together with multiple 100BASE-T1 and atleast one 10Base-T1S Interface
 - A **Watch** using the **Alphanumeric Display** from Broadcom. 
